@@ -34,15 +34,11 @@ const EditUser = () => {
     }
   };
 
-  if (loading) return <div className="container page-container"><div className="state-panel"><i className="bi bi-hourglass-split"></i>Loading...</div></div>;
-  if (!user) return <div className="container page-container"><div className="state-panel"><i className="bi bi-inbox"></i>User not found.</div></div>;
+  if (loading) return <div className="page-container"><div className="state-panel"><i className="bi bi-hourglass-split"></i>Loading...</div></div>;
+  if (!user) return <div className="page-container"><div className="state-panel"><i className="bi bi-inbox"></i>User not found.</div></div>;
 
   return (
-    <div className="container page-container">
-      <div className="page-header">
-        <h3><i className="bi bi-pencil-square me-2"></i>Edit User</h3>
-        <div className="page-subtitle">Update user information</div>
-      </div>
+    <div className="page-container">
       <div className="card">
         <div className="card-body p-4">
           <UserForm initialData={user} onSubmit={handleSubmit} error={error} isEdit={true} />

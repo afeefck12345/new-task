@@ -22,12 +22,12 @@ const UserDetails = () => {
     fetchUser();
   }, [id]);
 
-  if (loading) return <div className="container page-container"><div className="state-panel"><i className="bi bi-hourglass-split"></i>Loading...</div></div>;
-  if (error) return <div className="container page-container"><div className="alert alert-danger"><i className="bi bi-exclamation-triangle-fill me-2"></i>{error}</div></div>;
-  if (!user) return <div className="container page-container"><div className="state-panel"><i className="bi bi-inbox"></i>User not found.</div></div>;
+  if (loading) return <div className="page-container"><div className="state-panel"><i className="bi bi-hourglass-split"></i>Loading...</div></div>;
+  if (error) return <div className="page-container"><div className="alert alert-danger"><i className="bi bi-exclamation-triangle-fill me-2"></i>{error}</div></div>;
+  if (!user) return <div className="page-container"><div className="state-panel"><i className="bi bi-inbox"></i>User not found.</div></div>;
 
   return (
-    <div className="container page-container">
+    <div className="page-container">
       <div className="page-header d-flex align-items-center gap-3">
         <div
           className="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold"

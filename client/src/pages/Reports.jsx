@@ -20,17 +20,12 @@ const Reports = () => {
     fetchReport();
   }, []);
 
-  if (loading) return <div className="container page-container"><div className="state-panel"><i className="bi bi-hourglass-split"></i>Loading...</div></div>;
-  if (error) return <div className="container page-container"><div className="alert alert-danger"><i className="bi bi-exclamation-triangle-fill me-2"></i>{error}</div></div>;
+  if (loading) return <div className="page-container"><div className="state-panel"><i className="bi bi-hourglass-split"></i>Loading...</div></div>;
+  if (error) return <div className="page-container"><div className="alert alert-danger"><i className="bi bi-exclamation-triangle-fill me-2"></i>{error}</div></div>;
   if (!report) return null;
 
   return (
-    <div className="container page-container">
-      <div className="page-header">
-        <h3>User Reports</h3>
-        <div className="page-subtitle">Overview of your user base</div>
-      </div>
-
+    <div className="page-container">
       <div className="row mb-4 g-3">
         <div className="col-md-4">
           <div className="stat-card">

@@ -18,11 +18,7 @@ const AddUser = () => {
   };
 
   return (
-    <div className="container page-container">
-      <div className="page-header">
-        <h3><i className="bi bi-person-plus-fill me-2"></i>Add User</h3>
-        <div className="page-subtitle">Create a new user record</div>
-      </div>
+    <div className="page-container">
       <div className="card">
         <div className="card-body p-4">
           <UserForm onSubmit={handleSubmit} error={error} isEdit={false} />

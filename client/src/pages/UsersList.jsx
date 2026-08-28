@@ -51,12 +51,8 @@ const UsersList = () => {
   };
 
   return (
-    <div className="container page-container">
-      <div className="d-flex justify-content-between align-items-center page-header">
-        <div>
-          <h3>Users</h3>
-          <div className="page-subtitle">Manage your organization's users</div>
-        </div>
+    <div className="page-container">
+      <div className="d-flex justify-content-end align-items-center page-header">
         <Link to="/users/add" className="btn btn-primary">
           <i className="bi bi-plus-circle me-1"></i> Add User
         </Link>
